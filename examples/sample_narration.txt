@@ -1,0 +1,1 @@
+Welcome to the local synthesis pipeline. It splits long passages into short takes and caches every rendered segment.

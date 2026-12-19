@@ -1,0 +1,12 @@
+[tts]
+backend = "mock"
+voice = "narrator"
+device = "auto"
+min_free_vram_mib = 6000
+gap_ms = 400
+max_words_per_take = 34
+sample_rate = 22050
+
+[tts.pronunciation]
+API = "A P I"
+SQL = "sequel"
